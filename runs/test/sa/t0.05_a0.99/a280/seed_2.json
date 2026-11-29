@@ -1,0 +1,1 @@
+{"phase": "test", "family": "sa", "instance": "a280", "seed": 2, "budget": 140000, "params": {"t0_factor": 0.05, "alpha": 0.99}, "two_opt": false, "length": 7764, "evals": 140000, "gap": 201.0469174098488}

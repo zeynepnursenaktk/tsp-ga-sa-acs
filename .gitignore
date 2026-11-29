@@ -15,3 +15,12 @@ Thumbs.db
 *.egg-info/
 dist/
 build/
+
+# Ders metinleri ve ara rapor lokal kalsin; public repoda yok
+scripts/
+Adim2_Arastirma_Onerisi.md
+Adim3_Kesifsel_Analiz.md
+Adim4_Deney_Tasarimi.md
+Ara_Rapor.md
+Ara_Rapor.pdf
+

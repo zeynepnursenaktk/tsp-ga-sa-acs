@@ -1,0 +1,1 @@
+{"phase": "test", "family": "acs", "instance": "a280", "seed": 20, "budget": 140000, "params": {"m": 10, "beta": 5.0}, "two_opt": false, "length": 2651, "evals": 140000, "gap": 2.791779759596743}

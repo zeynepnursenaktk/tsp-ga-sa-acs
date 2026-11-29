@@ -1,0 +1,1 @@
+{"phase": "test", "family": "nn", "instance": "a280", "seed": 0, "budget": 1, "params": {}, "two_opt": false, "length": 3157, "evals": 1, "gap": 22.41178751454052}
