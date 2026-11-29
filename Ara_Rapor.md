@@ -2,7 +2,7 @@
 
 **Ara Rapor** (final makale değildir)
 
-**GitHub (public):** https://github.com/zeynepnursenaktk/tsp-ga-sa-acs-benchmark
+**GitHub (public):** https://github.com/zeynepnursenaktk/tsp-ga-sa-acs
 
 ---
 
@@ -81,4 +81,4 @@ Ham kayıtlar: `runs/test/`
 1. Reinelt, G. (1991). TSPLIB—A Traveling Salesman Problem Library. *ORSA Journal on Computing*, 3(4), 376–384. https://doi.org/10.1287/ijoc.3.4.376
 2. Dorigo, M., & Gambardella, L. M. (1997). Ant Colony System: A Cooperative Learning Approach to the Traveling Salesman Problem. *IEEE Transactions on Evolutionary Computation*, 1(1), 53–66.
 3. TSPLIB verisi: https://github.com/mastqe/tsplib
-4. Bu çalışmanın kodu ve kayıtları: https://github.com/zeynepnursenaktk/tsp-ga-sa-acs-benchmark
+4. Bu çalışmanın kodu ve kayıtları: https://github.com/zeynepnursenaktk/tsp-ga-sa-acs
