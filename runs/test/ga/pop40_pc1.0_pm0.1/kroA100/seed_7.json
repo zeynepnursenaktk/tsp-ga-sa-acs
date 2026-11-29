@@ -1,0 +1,1 @@
+{"phase": "test", "family": "ga", "instance": "kroA100", "seed": 7, "budget": 50000, "params": {"pop": 40, "pc": 1.0, "pm": 0.1}, "two_opt": false, "length": 27998, "evals": 50000, "gap": 31.557184475143313}

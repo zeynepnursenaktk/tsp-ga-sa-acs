@@ -1,0 +1,1 @@
+{"phase": "test", "family": "acs_2opt", "instance": "berlin52", "seed": 1, "budget": 26000, "params": {"m": 10, "beta": 5.0}, "two_opt": true, "length": 7924, "evals": 26000, "gap": 5.064969504110316}

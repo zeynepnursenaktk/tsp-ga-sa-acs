@@ -1,0 +1,1 @@
+{"phase": "tune", "family": "acs", "instance": "pr152", "seed": 1002, "budget": 30400, "params": {"m": 10, "beta": 5.0}, "two_opt": false, "length": 75112, "evals": 30400, "gap": 1.9407725088895524}

@@ -1,0 +1,1 @@
+{"phase": "test", "family": "sa", "instance": "berlin52", "seed": 12, "budget": 26000, "params": {"t0_factor": 0.05, "alpha": 0.99}, "two_opt": false, "length": 8101, "evals": 26000, "gap": 7.411827101564572}

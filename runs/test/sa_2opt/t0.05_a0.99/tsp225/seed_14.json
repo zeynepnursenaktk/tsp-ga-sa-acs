@@ -1,0 +1,1 @@
+{"phase": "test", "family": "sa_2opt", "instance": "tsp225", "seed": 14, "budget": 112500, "params": {"t0_factor": 0.05, "alpha": 0.99}, "two_opt": true, "length": 22061, "evals": 112500, "gap": 463.35546475995915}

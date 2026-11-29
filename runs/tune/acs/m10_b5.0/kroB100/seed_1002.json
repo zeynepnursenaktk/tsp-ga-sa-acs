@@ -1,0 +1,1 @@
+{"phase": "tune", "family": "acs", "instance": "kroB100", "seed": 1002, "budget": 20000, "params": {"m": 10, "beta": 5.0}, "two_opt": false, "length": 22311, "evals": 20000, "gap": 0.7678063321439863}

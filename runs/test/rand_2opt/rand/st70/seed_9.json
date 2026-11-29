@@ -1,0 +1,1 @@
+{"phase": "test", "family": "rand_2opt", "instance": "st70", "seed": 9, "budget": 35000, "params": {}, "two_opt": true, "length": 1489, "evals": 35000, "gap": 120.5925925925926}

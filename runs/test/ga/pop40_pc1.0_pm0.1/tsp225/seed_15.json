@@ -1,0 +1,1 @@
+{"phase": "test", "family": "ga", "instance": "tsp225", "seed": 15, "budget": 112500, "params": {"pop": 40, "pc": 1.0, "pm": 0.1}, "two_opt": false, "length": 7018, "evals": 112500, "gap": 79.21348314606742}

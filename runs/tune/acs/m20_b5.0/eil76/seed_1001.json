@@ -1,0 +1,1 @@
+{"phase": "tune", "family": "acs", "instance": "eil76", "seed": 1001, "budget": 15200, "params": {"m": 20, "beta": 5.0}, "two_opt": false, "length": 543, "evals": 15200, "gap": 0.929368029739777}

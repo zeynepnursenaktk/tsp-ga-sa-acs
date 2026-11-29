@@ -1,0 +1,1 @@
+{"ga": {"params": {"pop": 40, "pc": 1.0, "pm": 0.1}, "mean_rank": 1.2, "mean_gap": 123.71230652345312}, "sa": {"params": {"t0_factor": 0.05, "alpha": 0.99}, "mean_rank": 1.0, "mean_gap": 681.0218976420526}, "acs": {"params": {"m": 10, "beta": 5.0}, "mean_rank": 1.8, "mean_gap": 1.722127540893813}}

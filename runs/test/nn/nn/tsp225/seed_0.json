@@ -1,0 +1,1 @@
+{"phase": "test", "family": "nn", "instance": "tsp225", "seed": 0, "budget": 1, "params": {}, "two_opt": false, "length": 5030, "evals": 1, "gap": 28.447395301327887}

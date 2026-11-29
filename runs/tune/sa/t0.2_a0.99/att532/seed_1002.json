@@ -1,0 +1,1 @@
+{"phase": "tune", "family": "sa", "instance": "att532", "seed": 1002, "budget": 106400, "params": {"t0_factor": 0.2, "alpha": 0.99}, "two_opt": false, "length": 469274, "evals": 106400, "gap": 1594.9866358448314}

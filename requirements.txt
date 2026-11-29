@@ -1,0 +1,6 @@
+# Adım 3 keşif ortamı. Sürümler 27 Kasım 2026 sanal ortamından.
+tsplib95==0.7.1
+numpy==2.5.5
+matplotlib==3.11.2
+numba==0.68.1
+scipy==1.18.1

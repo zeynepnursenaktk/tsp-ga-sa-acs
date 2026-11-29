@@ -1,0 +1,1 @@
+{"phase": "tune", "family": "ga", "instance": "pr152", "seed": 1002, "budget": 30400, "params": {"pop": 80, "pc": 1.0, "pm": 0.1}, "two_opt": false, "length": 233466, "evals": 30400, "gap": 216.85621997231345}

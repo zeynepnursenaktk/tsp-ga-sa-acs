@@ -1,0 +1,1 @@
+{"phase": "test", "family": "acs", "instance": "eil51", "seed": 4, "budget": 25500, "params": {"m": 10, "beta": 5.0}, "two_opt": false, "length": 434, "evals": 25500, "gap": 1.8779342723004695}

@@ -1,0 +1,1 @@
+{"phase": "tune", "family": "acs", "instance": "lin105", "seed": 1003, "budget": 21000, "params": {"m": 10, "beta": 2.0}, "two_opt": false, "length": 14584, "evals": 21000, "gap": 1.4256902427150706}

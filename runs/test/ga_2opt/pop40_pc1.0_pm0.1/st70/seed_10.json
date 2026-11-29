@@ -1,0 +1,1 @@
+{"phase": "test", "family": "ga_2opt", "instance": "st70", "seed": 10, "budget": 35000, "params": {"pop": 40, "pc": 1.0, "pm": 0.1}, "two_opt": true, "length": 1490, "evals": 35000, "gap": 120.74074074074075}

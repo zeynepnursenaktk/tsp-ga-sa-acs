@@ -1,0 +1,1 @@
+{"phase": "test", "family": "acs", "instance": "kroA100", "seed": 0, "budget": 50000, "params": {"m": 10, "beta": 5.0}, "two_opt": false, "length": 21516, "evals": 50000, "gap": 1.099520721736679}

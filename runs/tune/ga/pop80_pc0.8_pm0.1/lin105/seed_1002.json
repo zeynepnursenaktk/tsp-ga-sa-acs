@@ -1,0 +1,1 @@
+{"phase": "tune", "family": "ga", "instance": "lin105", "seed": 1002, "budget": 21000, "params": {"pop": 80, "pc": 0.8, "pm": 0.1}, "two_opt": false, "length": 30294, "evals": 21000, "gap": 110.68224494053828}

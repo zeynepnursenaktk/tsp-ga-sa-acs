@@ -1,0 +1,1 @@
+{"phase": "test", "family": "nn", "instance": "berlin52", "seed": 0, "budget": 1, "params": {}, "two_opt": false, "length": 8980, "evals": 1, "gap": 19.066560594006894}

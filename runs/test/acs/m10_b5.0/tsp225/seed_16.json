@@ -1,0 +1,1 @@
+{"phase": "test", "family": "acs", "instance": "tsp225", "seed": 16, "budget": 112500, "params": {"m": 10, "beta": 5.0}, "two_opt": false, "length": 3946, "evals": 112500, "gap": 0.7660878447395302}

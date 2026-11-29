@@ -1,0 +1,1 @@
+{"phase": "tune", "family": "ga", "instance": "att532", "seed": 1001, "budget": 106400, "params": {"pop": 80, "pc": 0.8, "pm": 0.1}, "two_opt": false, "length": 128116, "evals": 106400, "gap": 362.74651448385464}

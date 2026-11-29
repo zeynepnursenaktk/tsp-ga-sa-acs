@@ -1,0 +1,1 @@
+{"phase": "tune", "family": "ga", "instance": "eil76", "seed": 1000, "budget": 15200, "params": {"pop": 40, "pc": 0.8, "pm": 0.1}, "two_opt": false, "length": 766, "evals": 15200, "gap": 42.37918215613383}

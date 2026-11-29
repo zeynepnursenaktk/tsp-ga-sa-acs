@@ -1,0 +1,1 @@
+{"phase": "test", "family": "ga", "instance": "ch150", "seed": 25, "budget": 75000, "params": {"pop": 40, "pc": 1.0, "pm": 0.1}, "two_opt": false, "length": 9607, "evals": 75000, "gap": 47.166053921568626}

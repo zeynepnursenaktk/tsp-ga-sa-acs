@@ -1,0 +1,1 @@
+{"phase": "tune", "family": "ga", "instance": "kroB100", "seed": 1003, "budget": 20000, "params": {"pop": 40, "pc": 1.0, "pm": 0.02}, "two_opt": false, "length": 46567, "evals": 20000, "gap": 110.3202204055824}
